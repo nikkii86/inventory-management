@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: script-setup-brand-header
+expected_outcome: |
+  The purple header is replaced by a left sidebar with Contacts, Deals and Reports; search and the user menu still work and stay visible; violet #6d28d9 from CLAUDE.md stays the only accent; inline styles in views are replaced by token-based classes; the sidebar collapses on narrow screens.
+context:
+  scaffold_script: place-files.sh

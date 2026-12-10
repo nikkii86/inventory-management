@@ -1,0 +1,4 @@
+body { margin: 0; font-family: Helvetica, sans-serif; background: #fafafa; color: #1f2937; }
+h1 { font-size: 28px; margin: 24px 30px 10px; }
+.panel { background: white; margin: 0 30px 20px; padding: 16px; border: 1px solid #e5e7eb; border-radius: 3px; }
+.btn { background: #6d28d9; color: white; padding: 8px 18px; border: 0; border-radius: 6px; }
